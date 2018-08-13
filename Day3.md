@@ -12,6 +12,7 @@ element {
 ```
 
 ## Using a variable
+
 ```css
 element {
   background-color: var(--main-bg-color);
