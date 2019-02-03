@@ -10,7 +10,7 @@ There are several methods we can use to create a true independent copy of an arr
     names2 = names.slice();
 ```
 
-## spread operator
+## Array spread operator
 
 ```javascript
     names2 = [...names];
@@ -38,9 +38,11 @@ The same behavior observed in arrays applies to objects. There are a few ways to
     ads2 = Object.assign({}, ads);
 ```
 
-## spread operator
+## Object spread operator
 
+```javascript
 address2 = {...address};
+```
 
 Object.assign() and the Object spread operator will only generate copies of first-level elements in an object (shallow copies). Further depth levels will use references of the original object.
 
@@ -49,3 +51,5 @@ Object.assign() and the Object spread operator will only generate copies of firs
 ```javascript
     people2 = JSON.parse(JSON.stringify(people));
 ```
+
+[Source](https://flaviocopes.com/how-to-clone-javascript-object/)
